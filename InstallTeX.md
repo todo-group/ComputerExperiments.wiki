@@ -2,7 +2,7 @@
 
 ## 教育用計算機システム(ECCS)
 
-  LaTeXとgnuplotはあらかじめインストールされている
+  LaTeX (TeX Live 2015)とgnuplot (5.0.6)があらかじめインストールされている
 
 ## Windows
 
