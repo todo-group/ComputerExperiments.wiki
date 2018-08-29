@@ -14,8 +14,8 @@
 
 * gnuplot (wgnuplot)のインストール
 
-  1. https://sourceforge.net/projects/gnuplot/files/gnuplot/5.0.7/​​ に行く
-  2. gp507-win32-mingw.exe (18.5MB)をダウンロードして開く
+  1. https://sourceforge.net/projects/gnuplot/files/gnuplot/5.2.4/ に行く
+  2. gp524-win32-mingw_2.exe (27.3MB)をダウンロードして開く
   3. 指示にしたがってインストールを進める
 
 ## macOS
@@ -23,13 +23,13 @@
 * LaTeX (MacTeX)のインストール
 
   1. http://www.tug.org/mactex/mactex-download.html に行く
-  2. MacTeX.pkg (3.0GB)をダウンロードして開く
+  2. MacTeX.pkg (3.2GB)をダウンロードして開く
   3. 指示にしたがってインストールを進める
 
 * gnuplot のインストール
 
   1. http://ricardo.ecn.wfu.edu/pub/gnuplot/ に行く
-  2. gnuplot-5.0.5-quartz.pkg (7.1MB)をダウンロードして開く
+  2. gnuplot-5.2.3-quartz.pkg (7.1MB)をダウンロードして開く
   3. 指示にしたがってインストールを進める
 
 * TeXShopで日本語の文書をコンパイルするには、初回に以下の設定が必要
@@ -37,4 +37,3 @@
   1. 「TexShop」メニュー > 「環境設定」を開く
   2. 左下の「設定プロファイル」プルダウンから「pTeX (ptex2pdf)」を選んだ後、「OK」
   3. TeXShopを終了し、再度開く
-
