@@ -28,6 +28,29 @@
 
 * macOSでキーボードからバックスラッシュ「\」が入力できないときは、option + ¥ を使えばよい
 
+### Overleaf
+
+* オンラインLaTeXエディタ。Webブラウザ上でLaTeX文書の作成、保存、コンパイルが可能
+* 使用方法
+
+  1. 初回のみ: https://www.overleaf.com にアクセスし、「Register」からユーザ登録を行う
+  2. 2回目以降: EmailとPasswordを入力してログインする
+  3. 新しい文書の作成
+     1. 「New Project」→「Blank Project」を選択し、適当な名前(例: 計算機実験Iレポート1)を入力して「Create」
+     2. 日本語の文章を作成する場合に必要な準備
+        - 左上のファイルアイコンをクリックして、「New File」を選択、「File Name」に「latexmkrc」を指定して「Create」
+	- 左のファイル一覧にlatexmkrcが現れるので選択し、以下の通り入力する
+
+          $latex = 'platex';
+          $bibtex = 'pbibtex';
+          $dvipdf = 'dvipdfmx %O -o %D %S';
+          $makeindex = 'mendex %O -o %D %S';
+          $pdf_mode = 3; 
+
+        - メニューボタンを押して、「Compiler」に「LaTeX」を選択する
+
+  4. main.texを編集する。ファイル一覧のPDFをクリックし、「Recompile」ボタンを押すとPDFファイルが作成される。あるいは、右上の矢印「Split Screen」をクリックすると、LaTeXのソースコードとPDFプレビューを並べて表示できる。
+
 ***
 
 ## gnuplot
