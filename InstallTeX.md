@@ -1,40 +1,22 @@
 # C言語環境、LaTeX、gnuplotのインストールに関する情報
 
-最も簡単なのは
+教育用計算機システム(ECCS)のiMacを利用するのが最も簡単(全て揃っている)
 
-* 大学でECCSを使う(全て揃っている)
+自分のPCに環境を揃えたい場合には、[MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/) (C言語環境、gnuplot) + [Overleaf](https://www.overleaf.com) (LaTeX)を使うのが便利
 
-あるいは
+## C言語環境
 
-* MateriApps LIVE! (C言語環境、gnuplot) + Overleaf (LaTeX)
+### Windows/macOS
+
+* [MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/)にはCコンパイラやLAPACKなど必要なものがインストールされている
+
+### macOS
+
+* AppStoreからXCodeをインストールすることでCコンパイラが利用可能
+
+***
 
 ## LaTeX
-
-### 教育用計算機システム(ECCS)
-
-  LaTeX (TeX Live 2015)があらかじめインストールされている
-
-### Windows
-
-* LaTeX (TeX Live)のインストール
-
-  1. https://www.tug.org/texlive/acquire-netinstall.html に行く
-  2. その3行目にある install-tl-windows.exe (15MB)をダウンロードして開く
-  3. 指示にしたがってインストールを進める
-
-## macOS
-
-* LaTeX (TeX Live)のインストール
-
-  1. https://texwiki.texjp.org/?TeX%20Live%2FMac にしたがってインストール
-
-* TeXShopで日本語の文書をコンパイルするには、初回に以下の設定が必要
-
-  1. 「TexShop」メニュー > 「環境設定」を開く
-  2. 左下の「設定プロファイル」プルダウンから「pTeX (ptex2pdf)」を選んだ後、「OK」
-  3. TeXShopを終了し、再度開く
-
-* macOSでキーボードからバックスラッシュ「\」が入力できないときは、option + ¥ を使えばよい
 
 ### Overleaf
 
@@ -61,15 +43,37 @@
 
   4. main.texを編集する。ファイル一覧のPDFをクリックし「Recompile」ボタンを押すと、PDFファイルが作成される。あるいは、右上の矢印「Split Screen」をクリックしてLaTeXのソースコードとPDFプレビューを並べて表示することもできる
 
+### Windows
+
+* LaTeX (TeX Live)のインストール
+
+  1. https://www.tug.org/texlive/acquire-netinstall.html に行く
+  2. その3行目にある install-tl-windows.exe (15MB)をダウンロードして開く
+  3. 指示にしたがってインストールを進める
+
+### macOS
+
+* LaTeX (TeX Live)のインストール
+
+  1. https://texwiki.texjp.org/?TeX%20Live%2FMac にしたがってインストール
+
+* TeXShopで日本語の文書をコンパイルするには、初回に以下の設定が必要
+
+  1. 「TexShop」メニュー > 「環境設定」を開く
+  2. 左下の「設定プロファイル」プルダウンから「pTeX (ptex2pdf)」を選んだ後、「OK」
+  3. TeXShopを終了し、再度開く
+
+* macOSでキーボードからバックスラッシュ「\」が入力できないときは、option + ¥ を使えばよい
+
 ***
 
 ## gnuplot
 
-### 教育用計算機システム(ECCS)
+### Windows/macOS
 
-  gnuplot (5.0.6)があらかじめインストールされている
+* [MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/)にはgnuplotがインストールされている
 
-## Windows
+### Windows
 
 * gnuplot (wgnuplot)のインストール
 
@@ -80,7 +84,7 @@
 * gnuplot で作成したポストスクリプトファイルを見るには？
   * TeX Liveのインストール時に同時にインストールされるPS_Viewというプレビューワーを使えば、ポストスクリプトファイルを表示することができる
 
-## macOS
+### macOS
 
 * gnuplot のインストール
 
