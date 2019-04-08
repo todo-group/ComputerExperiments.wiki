@@ -1,4 +1,12 @@
-# LaTeXとgnuplotのインストールに関する情報
+# C言語環境、LaTeX、gnuplotのインストールに関する情報
+
+最も簡単なのは
+
+* 大学でECCSを使う(全て揃っている)
+
+あるいは
+
+* MateriApps LIVE! (C言語環境、gnuplot) + Overleaf (LaTeX)
 
 ## LaTeX
 
