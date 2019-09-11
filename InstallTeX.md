@@ -2,6 +2,9 @@
 
 教育用計算機システム(ECCS)のiMacを利用するのが最も簡単(全て揃っている)
 
+  * ECCSのユーザ名・パスワードは、UTokyoアカウントと共通
+  * [パスワードの再発行](https://www.ecc.u-tokyo.ac.jp/announcement/2004/03/23_300.html)
+
 自分のPCに環境を揃えたい場合には、[MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/) (C言語環境、gnuplot) + [Overleaf](https://www.overleaf.com) (LaTeX)を使うのが便利
 
 ## C言語環境
@@ -48,7 +51,7 @@
 * LaTeX (TeX Live)のインストール
 
   1. https://www.tug.org/texlive/acquire-netinstall.html に行く
-  2. その3行目にある install-tl-windows.exe (15MB)をダウンロードして開く
+  2. その3行目にある install-tl-windows.exe (18MB)をダウンロードして開く
   3. 指示にしたがってインストールを進める
 
 ### macOS
@@ -77,8 +80,8 @@
 
 * gnuplot (wgnuplot)のインストール
 
-  1. https://sourceforge.net/projects/gnuplot/files/gnuplot/5.2.4/ に行く
-  2. gp524-win32-mingw_2.exe (27.3MB)をダウンロードして開く
+  1. https://sourceforge.net/projects/gnuplot/files/gnuplot/5.2.7/ に行く
+  2. gp527-win64-mingw.exe (27.5MB)をダウンロードして開く
   3. 指示にしたがってインストールを進める
 
 * gnuplot で作成したポストスクリプトファイルを見るには？
